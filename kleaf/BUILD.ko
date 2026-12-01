@@ -10,13 +10,13 @@ config_setting(name = "msync2_lic_set", flag_values = {":msync2_lic": "true"})
 
 selects.config_setting_group(
     name = "msync2_lic_6.1_set",
-    match_all = [":msync2_lic_set", "@//build/bazel_mgk_rules:kernel_version_6.1"]
+    match_all = [":msync2_lic_set", "@//vendor/mediatek/bazel_mgk_rules:kernel_version_6.1"]
 )
 selects.config_setting_group(
     name = "msync2_lic_6.6_set",
-    match_all = [":msync2_lic_set", "@//build/bazel_mgk_rules:kernel_version_6.6"]
+    match_all = [":msync2_lic_set", "@//vendor/mediatek/bazel_mgk_rules:kernel_version_6.6"]
 )
 selects.config_setting_group(
     name = "msync2_lic_mainline_set",
-    match_all = [":msync2_lic_set", "@//build/bazel_mgk_rules:kernel_version_mainline"]
+    match_all = [":msync2_lic_set", "@//vendor/mediatek//bazel_mgk_rules:kernel_version_mainline"]
 )
