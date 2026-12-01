@@ -23,11 +23,11 @@ define_kleaf_workspace_epilog()
 new_local_repository(
     name="mgk_internal",
     path="vendor/mediatek",
-    build_file = "//build/bazel_mgk_rules:kleaf/BUILD.internal"
+    build_file = "//vendor/mediatek/bazel_mgk_rules:kleaf/BUILD.internal"
 )
 
 new_local_repository(
     name="mgk_ko",
     path="vendor/mediatek/kernel_modules",
-    build_file = "//build/bazel_mgk_rules:kleaf/BUILD.ko"
+    build_file = "//vendor/mediatek/bazel_mgk_rules:kleaf/BUILD.ko"
 )

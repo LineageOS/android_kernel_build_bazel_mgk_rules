@@ -465,7 +465,7 @@ mgk_build_config = rule(
             default = "//build/kernel/kleaf:config_local",
         ),
         "mgk_internal": attr.label(
-            default = "//build/bazel_mgk_rules:mgk_internal",
+            default = "//vendor/mediatek/bazel_mgk_rules:mgk_internal",
         ),
     },
 )
