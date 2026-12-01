@@ -103,6 +103,8 @@ def define_mgk(
         device_user_modules,
         platform_device_user_modules,
         symbol_list,
+        additional_symbol_lists,
+        KMI_white_list,
         dtb_files = None,
         dtbo_config = None,
         build_dtbo_image = False,
@@ -199,7 +201,10 @@ def define_mgk(
                 module_outs = common_eng_modules if ack_build == "eng" else common_userdebug_modules if ack_build == "userdebug" else common_user_modules if ack_build == "user" else [],
                 module_implicit_outs = common_modules if ack_build == "ack" else [],
                 base_kernel = None,
-                trim_nonlisted_kmi = False,
+                trim_nonlisted_kmi = True if ack_build == "ack" and symbol_list != None and defconfig_overlays.strip() == "" else False,
+                kmi_symbol_list = symbol_list,
+                additional_kmi_symbol_lists = additional_symbol_lists,
+                kmi_symbol_list_strict_mode = True if ack_build == "ack" and symbol_list != None else False,
             )
         if True:
             # for device module tree
@@ -226,7 +231,8 @@ def define_mgk(
                 dtstree = "//vendor/{}/modules/arch/arm64/boot/dts:mtk_dt".format(vendor) if vendor else native.package_relative_label("arch/arm64/boot/dts:mtk_dt"),
                 # ABI
                 kmi_symbol_list = symbol_list,
-                trim_nonlisted_kmi = False,
+                trim_nonlisted_kmi = True if ack_build == "ack" and symbol_list != None and defconfig_overlays.strip() == "" else False,
+                additional_kmi_symbol_lists = additional_symbol_lists + KMI_white_list,
                 kmi_symbol_list_strict_mode = False,
                 collect_unstripped_modules = True,
             )
