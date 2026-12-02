@@ -226,7 +226,7 @@ def define_mgk(
                     "modules",
                     "dtbs",
                 ],
-                strip_modules = False,
+                strip_modules = True,
                 base_kernel = "//common:kernel_aarch64_debug" if build == "ack" else ":{}_kernel_aarch64.{}".format(name, build),
                 module_signing_key = "certs/mtk_signing_key.pem",
                 modules_prepare_force_generate_headers = True,
