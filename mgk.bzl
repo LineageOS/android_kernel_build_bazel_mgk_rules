@@ -370,6 +370,12 @@ def define_mgk(
                 flat = False,
             )
 
+    copy_to_dist_dir(
+        name = "{}_customer_uapi_headers_dist".format(name),
+        data = [":{}_merged_uapi_headers.user".format(name)],
+        flat = True,
+    )
+
     kernel_module(
         name = "{}_modules.eng".format(name),
         srcs = [":{}_sources".format(name)],
