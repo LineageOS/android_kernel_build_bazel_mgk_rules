@@ -357,6 +357,13 @@ def define_mgk(
                 flat = False,
             )
         else:
+            native.genrule(
+                name = "{}_system_dlkm_modules_load.{}".format(name, build),
+                outs = ["{}_system_dlkm_modules_load.{}/system_dlkm.modules.load".format(name, build)],
+                cmd = "printf '%s\\n' {} > $@".format(" ".join(sorted([paths.basename(m) for m in (
+                    common_eng_modules if build == "eng" else common_userdebug_modules if build == "userdebug" else common_user_modules
+                ) if m in common_modules]))),
+            )
             copy_to_dist_dir(
                 name = "{}_customer_dist.{}".format(name, build),
                 data = [":{}_kernel_aarch64.{}".format(name, build)] + (
@@ -366,8 +373,9 @@ def define_mgk(
                     ":{}.{}".format(name, build),
                     ":{}_customer_modules_install.{}".format(name, build),
                     ":{}_merged_uapi_headers.{}".format(name, build),
+                    ":{}_system_dlkm_modules_load.{}".format(name, build),
                 ] + ([":{}.{}/{}".format(name, build, m) for m in device_common_user_modules] if build == "user" else []) + ([":{}_kernel_images.{}".format(name, build)] if build_dtbo_image else []),
-                flat = False,
+                flat = True,
             )
 
     copy_to_dist_dir(
