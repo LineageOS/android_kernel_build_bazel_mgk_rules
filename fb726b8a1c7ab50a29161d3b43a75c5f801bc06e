@@ -88,6 +88,24 @@
       "parentUuid": "71a07f11_daadbf82",
       "revId": "fb726b8a1c7ab50a29161d3b43a75c5f801bc06e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1837214d_5dc8566a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-12-14T13:47:05Z",
+      "side": 1,
+      "message": "The only issue I can think of is for env who sync multiple OEMs kernel modules and use the same dist target name, but this is an issue even for QCOM platforms who use kernel-platform.",
+      "parentUuid": "63f99ec5_eb2d8bdb",
+      "revId": "fb726b8a1c7ab50a29161d3b43a75c5f801bc06e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
