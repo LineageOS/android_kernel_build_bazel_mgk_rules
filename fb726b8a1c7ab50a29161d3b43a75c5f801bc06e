@@ -52,6 +52,24 @@
       "parentUuid": "e6eb4d46_e92738af",
       "revId": "fb726b8a1c7ab50a29161d3b43a75c5f801bc06e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71a07f11_daadbf82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-12-14T13:41:25Z",
+      "side": 1,
+      "message": "CI builds are per device (it\u0027s not gonna sync other devices kernels) so I don\u0027t get your point. And yes Tetris is supposed to use vendor/nothing/modules for old kernel_device_modules-6.1 repo",
+      "parentUuid": "10f653bd_4e1410a4",
+      "revId": "fb726b8a1c7ab50a29161d3b43a75c5f801bc06e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
