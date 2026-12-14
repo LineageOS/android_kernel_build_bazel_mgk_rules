@@ -16,6 +16,24 @@
       "message": "Won\u0027t the structure vendor/$vendor/modules clash for different platform variants?",
       "revId": "fb726b8a1c7ab50a29161d3b43a75c5f801bc06e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6eb4d46_e92738af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-12-14T13:30:12Z",
+      "side": 1,
+      "message": "?",
+      "parentUuid": "94c0e536_a3ca2660",
+      "revId": "fb726b8a1c7ab50a29161d3b43a75c5f801bc06e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
