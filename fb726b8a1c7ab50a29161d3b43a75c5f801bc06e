@@ -106,6 +106,24 @@
       "parentUuid": "63f99ec5_eb2d8bdb",
       "revId": "fb726b8a1c7ab50a29161d3b43a75c5f801bc06e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21d87023_1bed02bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-12-14T13:49:44Z",
+      "side": 1,
+      "message": "An example for this is, you have X moto from ODM A and Y moto from ODM B on your env. They would most likely use the same path and same dist target name, which would be an issue.\n\nThe solution would\u0027ve been to merge the two moto into the same kernel module repo.",
+      "parentUuid": "1837214d_5dc8566a",
+      "revId": "fb726b8a1c7ab50a29161d3b43a75c5f801bc06e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
